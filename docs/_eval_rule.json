@@ -1,0 +1,1507 @@
+{
+ "summary": {
+  "labels": 71,
+  "tp": 50,
+  "preds": 50,
+  "precision": 1.0,
+  "recall": 0.7042,
+  "f1": 0.8264,
+  "severity_accuracy": 1.0,
+  "false_pos_total": 0,
+  "c_metrics": {
+   "labels": 10,
+   "tp": 9,
+   "preds": 9,
+   "precision": 1.0,
+   "recall": 0.9,
+   "f1": 0.9474,
+   "noise_total": 0
+  },
+  "llm_calls_total": 0,
+  "elapsed_ms_total": 6,
+  "wall_ms": 1177
+ },
+ "results": [
+  {
+   "id": "M01",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 6
+  },
+  {
+   "id": "M02",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M03",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M04",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 2,
+   "c_tp": 2,
+   "c_preds": 2,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M05",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M06",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M07",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M08",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M09",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M10",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 1,
+   "c_preds": 1,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M11",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M12",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M13",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M14",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 1,
+   "c_preds": 1,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M15",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M16",
+   "n_labels": 3,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "凯旋归来",
+    "免费赠送",
+    "能否取得好成绩，取决于队员平时的积累"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M17",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "通过这次并网验收，使园区对分布式能源的管理水平上了一个台阶",
+    "运行数据提高了一个新的高度"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M18",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "亲眼目睹",
+    "让车辆周转率得到提升的问题得到解决"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 1,
+   "c_tp": 1,
+   "c_preds": 1,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M19",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M20",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M21",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M22",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M23",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M24",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 2,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M25",
+   "n_labels": 4,
+   "n_preds": 4,
+   "n_tp": 4,
+   "tp_pred_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M26",
+   "n_labels": 4,
+   "n_preds": 4,
+   "n_tp": 4,
+   "tp_pred_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M27",
+   "n_labels": 4,
+   "n_preds": 4,
+   "n_tp": 4,
+   "tp_pred_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M28",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 1,
+   "c_preds": 1,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M29",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 3,
+   "tp_pred_idx": [
+    0,
+    1,
+    2
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 2,
+   "c_tp": 2,
+   "c_preds": 2,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M30",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 3,
+   "tp_pred_idx": [
+    0,
+    1,
+    2
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 1,
+   "c_preds": 1,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M31",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M32",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 3,
+   "tp_pred_idx": [
+    0,
+    1,
+    2
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M33",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 3,
+   "tp_pred_idx": [
+    0,
+    1,
+    2
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M34",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "线上购票将于12月28日截止"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M35",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "藏书已达十五万册"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M36",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "青穗计划"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M37",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "景观桥改建预计下月完工"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M38",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "改革首月日均运送乘客二千六百人次"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M39",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "主题展展期为两个月"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M40",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M41",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M42",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M43",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M44",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M45",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M46",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M47",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M48",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M49",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M50",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M51",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M52",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M53",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 3,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M54",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M55",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M56",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "高峰时段的接待能力得到明显改善",
+    "能否快速学会游泳，取决于教练的指导水平"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M57",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "通过这次入户宣传，使居民对阶梯电价的认识得到了提高",
+    "亲眼目睹"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M58",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "只有多开发有创意的产品，就能让文创店的人气持续下去"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M59",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "让健身环境得到提高"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "M60",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "这得益于让课程贴近需求的做法得到了坚持",
+    "亲眼目睹"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  }
+ ]
+}

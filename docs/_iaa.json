@@ -1,0 +1,260 @@
+{
+  "note": "类别级 Krippendorff α + span 级匹配率；第二标注者须为真人独立标注",
+  "iaa": {
+    "alpha": 0.8287,
+    "n_units": 26,
+    "categories": [
+      "一致性问题",
+      "数字与计量",
+      "易错词",
+      "标点与格式",
+      "禁用词与规范用语",
+      "称谓与专名",
+      "语法搭配"
+    ],
+    "observed_disagreement": 12.0,
+    "expected_disagreement": 70.0392,
+    "coincidence_by_category": {
+      "一致性问题": {
+        "observed": 0.0,
+        "expected": 10.8235
+      },
+      "数字与计量": {
+        "observed": 2.0,
+        "expected": 2.0
+      },
+      "易错词": {
+        "observed": 0.0,
+        "expected": 20.8627
+      },
+      "标点与格式": {
+        "observed": 2.0,
+        "expected": 17.6863
+      },
+      "禁用词与规范用语": {
+        "observed": 4.0,
+        "expected": 3.9216
+      },
+      "称谓与专名": {
+        "observed": 4.0,
+        "expected": 3.9216
+      },
+      "语法搭配": {
+        "observed": 0.0,
+        "expected": 10.8235
+      }
+    }
+  },
+  "span": {
+    "a_labels": 32,
+    "b_labels": 35,
+    "exact_matches": 25,
+    "overlap_matches": 31,
+    "exact_rate": 0.7812,
+    "overlap_rate": 0.9688,
+    "note": "para_idx 已按 span 实际所在段归一到 0-based（主集为 0-based、标注工具为 1-based）",
+    "per_unit": {
+      "M04": {
+        "a": 2,
+        "b": 3,
+        "matched": 2,
+        "matched_spans": [
+          "其它",
+          "（夜间园区不对外开放。"
+        ]
+      },
+      "M05": {
+        "a": 2,
+        "b": 2,
+        "matched": 2,
+        "matched_spans": [
+          "截止11月30日",
+          "30日,"
+        ]
+      },
+      "M08": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M10": {
+        "a": 2,
+        "b": 1,
+        "matched": 1,
+        "matched_spans": [
+          "环保部"
+        ]
+      },
+      "M14": {
+        "a": 2,
+        "b": 2,
+        "matched": 2,
+        "matched_spans": [
+          "文化部",
+          "份量"
+        ]
+      },
+      "M20": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M25": {
+        "a": 4,
+        "b": 4,
+        "matched": 4,
+        "matched_spans": [
+          "布署",
+          "迫不急待",
+          "！！",
+          "截止"
+        ]
+      },
+      "M26": {
+        "a": 4,
+        "b": 4,
+        "matched": 4,
+        "matched_spans": [
+          "布署",
+          "。。",
+          "峻工",
+          "好象"
+        ]
+      },
+      "M29": {
+        "a": 5,
+        "b": 5,
+        "matched": 5,
+        "matched_spans": [
+          "松驰",
+          "。。",
+          "一如继往",
+          "份量",
+          "其它"
+        ]
+      },
+      "M33": {
+        "a": 3,
+        "b": 3,
+        "matched": 3,
+        "matched_spans": [
+          "幅射",
+          "布署",
+          "重覆"
+        ]
+      },
+      "M34": {
+        "a": 1,
+        "b": 2,
+        "matched": 1,
+        "matched_spans": [
+          "线上购票将于12月28日截止"
+        ]
+      },
+      "M38": {
+        "a": 1,
+        "b": 2,
+        "matched": 1,
+        "matched_spans": [
+          "改革首月日均运送乘客二千六百人次"
+        ]
+      },
+      "M39": {
+        "a": 1,
+        "b": 2,
+        "matched": 1,
+        "matched_spans": [
+          "主题展展期为两个月"
+        ]
+      },
+      "M41": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M42": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M44": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M46": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M47": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M48": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M51": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M52": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M54": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M55": {
+        "a": 0,
+        "b": 0,
+        "matched": 0,
+        "matched_spans": []
+      },
+      "M56": {
+        "a": 2,
+        "b": 2,
+        "matched": 2,
+        "matched_spans": [
+          "高峰时段的接待能力得到明显改善",
+          "能否快速学会游泳，取决于教练的指导水平"
+        ]
+      },
+      "M57": {
+        "a": 2,
+        "b": 2,
+        "matched": 2,
+        "matched_spans": [
+          "通过这次入户宣传，使居民对阶梯电价的认识得到了提高",
+          "亲眼目睹"
+        ]
+      },
+      "M59": {
+        "a": 1,
+        "b": 1,
+        "matched": 1,
+        "matched_spans": [
+          "让健身环境得到提高"
+        ]
+      }
+    }
+  }
+}

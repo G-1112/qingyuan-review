@@ -1,0 +1,707 @@
+{
+ "summary": {
+  "labels": 26,
+  "tp": 21,
+  "preds": 27,
+  "precision": 0.7778,
+  "recall": 0.8077,
+  "f1": 0.7925,
+  "severity_accuracy": 1.0,
+  "false_pos_total": 6,
+  "c_metrics": {
+   "labels": 6,
+   "tp": 6,
+   "preds": 14,
+   "precision": 0.4286,
+   "recall": 1.0,
+   "f1": 0.6,
+   "noise_total": 8
+  },
+  "llm_calls_total": 111,
+  "elapsed_ms_total": 387195,
+  "wall_ms": 394348
+ },
+ "results": [
+  {
+   "id": "M04",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 2,
+   "c_tp": 2,
+   "c_preds": 2,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 7627
+  },
+  {
+   "id": "M05",
+   "n_labels": 2,
+   "n_preds": 3,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    1,
+    2
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "昨日正式投运",
+     "cat": "一致性问题",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 20255
+  },
+  {
+   "id": "M08",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 3,
+   "elapsed_ms": 6946
+  },
+  {
+   "id": "M10",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    1
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "一百二十个摊位",
+     "cat": "一致性问题",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 1,
+   "c_preds": 1,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 19493
+  },
+  {
+   "id": "M14",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 1,
+   "c_preds": 1,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 17631
+  },
+  {
+   "id": "M20",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 5,
+   "elapsed_ms": 32497
+  },
+  {
+   "id": "M25",
+   "n_labels": 4,
+   "n_preds": 5,
+   "n_tp": 4,
+   "tp_pred_idx": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "本月承接三场大型展会，累计观众超过五万人次，主办方预计全年展览面积将突破十万平方米。",
+     "cat": "一致性问题",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 5,
+   "elapsed_ms": 19899
+  },
+  {
+   "id": "M26",
+   "n_labels": 4,
+   "n_preds": 4,
+   "n_tp": 4,
+   "tp_pred_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 5,
+   "elapsed_ms": 15074
+  },
+  {
+   "id": "M29",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 3,
+   "tp_pred_idx": [
+    0,
+    1,
+    2
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 2,
+   "c_tp": 2,
+   "c_preds": 2,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 6,
+   "elapsed_ms": 18693
+  },
+  {
+   "id": "M33",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 3,
+   "tp_pred_idx": [
+    0,
+    1,
+    2
+   ],
+   "tp_label_idx": [
+    0,
+    1,
+    2
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 6,
+   "elapsed_ms": 28154
+  },
+  {
+   "id": "M34",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "12月28日截止",
+     "cat": "一致性问题",
+     "sev": "B",
+     "rule": null,
+     "para": 2
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 5,
+   "elapsed_ms": 22280
+  },
+  {
+   "id": "M38",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "改革首月日均运送乘客二千六百人次"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 7,
+   "elapsed_ms": 28655
+  },
+  {
+   "id": "M39",
+   "n_labels": 1,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "主题展展期为两个月"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 7,
+   "elapsed_ms": 20697
+  },
+  {
+   "id": "M41",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 4870
+  },
+  {
+   "id": "M42",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 3818
+  },
+  {
+   "id": "M44",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 7784
+  },
+  {
+   "id": "M46",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "周五晚收拍",
+     "cat": "一致性问题",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 20584
+  },
+  {
+   "id": "M47",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 4592
+  },
+  {
+   "id": "M48",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 14323
+  },
+  {
+   "id": "M51",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 2557
+  },
+  {
+   "id": "M52",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 3,
+   "elapsed_ms": 7811
+  },
+  {
+   "id": "M54",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "三、四天应写作三四天",
+     "cat": "语法搭配",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 5,
+   "elapsed_ms": 14086
+  },
+  {
+   "id": "M55",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 1,
+   "llm_calls": 3,
+   "elapsed_ms": 10258
+  },
+  {
+   "id": "M56",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "高峰时段的接待能力得到明显改善",
+    "能否快速学会游泳，取决于教练的指导水平"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 6783
+  },
+  {
+   "id": "M57",
+   "n_labels": 2,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [
+    "亲眼目睹"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 13381
+  },
+  {
+   "id": "M59",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 6,
+   "elapsed_ms": 18447
+  }
+ ]
+}

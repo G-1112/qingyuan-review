@@ -1,0 +1,1011 @@
+{
+  "version": "1.0",
+  "note": "本词库为团队依据公开行业规范与通行编校资料整理的演示用知识资产，逐条标注来源性质；不逐字复刻任何受版权保护文本。guards 为误报护栏：命中位置附近（±12字符）出现护栏词时不报（引述/教学语境豁免）。；replace_with 为可自动修正字段（仅限词形替换安全项），供一键修订稿使用。",
+  "default_guards": [
+    "误称",
+    "误写",
+    "错写",
+    "错称",
+    "误称",
+    "原称",
+    "旧称",
+    "曾称",
+    "史称",
+    "俗称",
+    "又称为",
+    "改为",
+    "应称",
+    "应为",
+    "应写",
+    "应作",
+    "应使用",
+    "规范",
+    "正确",
+    "错误",
+    "不当",
+    "避免",
+    "不得",
+    "禁止",
+    "不应",
+    "不能使用",
+    "勿用",
+    "举例",
+    "例如",
+    "示例",
+    "错用",
+    "误用",
+    "一字之差",
+    "辨析"
+  ],
+  "guard_window": 12,
+  "entries": [
+    {
+      "id": "BT-001",
+      "category": "禁用词与规范用语",
+      "severity": "A",
+      "type": "literal",
+      "pattern": "南朝鲜",
+      "suggestion": "朝鲜半岛南部国家的规范译名为\"韩国\"。",
+      "source": "《新华社新闻信息报道中的禁用词和规范用语》公开报道部分（整理稿）"
+    },
+    {
+      "id": "BT-002",
+      "category": "禁用词与规范用语",
+      "severity": "A",
+      "type": "regex",
+      "pattern": "台湾(总统|政府|国家|国旗|国歌)",
+      "suggestion": "涉台表述须符合一个中国原则：不得将台湾作国家化表述，应使用\"台湾当局\"\"中国台湾地区\"等规范说法。",
+      "source": "公开报道涉台表述规范（整理稿）"
+    },
+    {
+      "id": "BT-003",
+      "category": "禁用词与规范用语",
+      "severity": "A",
+      "type": "literal",
+      "pattern": "支那",
+      "suggestion": "历史侮辱性称谓，新闻报道中严禁使用；指日本应称\"日本\"。",
+      "source": "《新华社新闻信息报道中的禁用词和规范用语》公开报道部分（整理稿）"
+    },
+    {
+      "id": "BT-004",
+      "category": "禁用词与规范用语",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "残废",
+      "suggestion": "对肢体缺陷者的规范称谓为\"残疾人\"，避免歧视性表述。",
+      "source": "公开报道规范用语要求（整理稿）"
+    },
+    {
+      "id": "BT-005",
+      "category": "禁用词与规范用语",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "傻子",
+      "suggestion": "规范表述为\"智力障碍者\"，避免侮辱性称谓。",
+      "source": "公开报道规范用语要求（整理稿）"
+    },
+    {
+      "id": "BT-006",
+      "category": "禁用词与规范用语",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "哑巴",
+      "suggestion": "规范表述为\"聋哑人\"或\"言语障碍者\"。",
+      "source": "公开报道规范用语要求（整理稿）"
+    },
+    {
+      "id": "BT-007",
+      "category": "禁用词与规范用语",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "老外",
+      "suggestion": "正式报道中宜用\"外国人\"或具体国籍，\"老外\"属口语化表述。",
+      "source": "公开报道规范用语要求（整理稿）",
+      "replace_with": "外国人"
+    },
+    {
+      "id": "BT-008",
+      "category": "禁用词与规范用语",
+      "severity": "A",
+      "type": "literal",
+      "pattern": "杀人犯",
+      "suggestion": "未经人民法院依法判决，不得称\"罪犯\"或\"××犯\"，应称\"犯罪嫌疑人\"或\"被告人\"。",
+      "source": "刑事诉讼法无罪推定精神及公开报道司法表述规范（整理稿）",
+      "guards": [
+        "依法判决",
+        "已判决",
+        "判刑",
+        "获刑",
+        "被判处"
+      ]
+    },
+    {
+      "id": "GN-001",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "环保部(?!门)",
+      "suggestion": "2018年机构改革后已不再保留环境保护部，应称\"生态环境部\"（或历史语境注明原称）。",
+      "source": "2018年党和国家机构改革方案公开信息（整理稿）",
+      "replace_with": "生态环境部"
+    },
+    {
+      "id": "GN-002",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "国土资源部(?!门)",
+      "suggestion": "2018年机构改革后已不再保留国土资源部，职责划入\"自然资源部\"。",
+      "source": "2018年党和国家机构改革方案公开信息（整理稿）",
+      "replace_with": "自然资源部"
+    },
+    {
+      "id": "GN-003",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "卫计委(?!门)",
+      "suggestion": "2018年机构改革后组建\"国家卫生健康委员会\"，不再保留国家卫生和计划生育委员会。",
+      "source": "2018年党和国家机构改革方案公开信息（整理稿）",
+      "replace_with": "国家卫生健康委员会"
+    },
+    {
+      "id": "GN-004",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "交通部(?!门)",
+      "suggestion": "2008年组建\"交通运输部\"，此后不应再以\"交通部\"作为机构现名使用。",
+      "source": "国务院机构改革公开信息（整理稿）",
+      "replace_with": "交通运输部"
+    },
+    {
+      "id": "GN-005",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "文化部(?!门)",
+      "suggestion": "2018年机构改革后组建\"文化和旅游部\"，不再保留文化部。",
+      "source": "2018年党和国家机构改革方案公开信息（整理稿）",
+      "replace_with": "文化和旅游部"
+    },
+    {
+      "id": "GN-006",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "银监会(?!门)",
+      "suggestion": "原银监会、银保监会职责已划入\"国家金融监督管理总局\"（2023年金融监管体系改革）。",
+      "source": "2023年金融监管机构改革公开信息（整理稿）",
+      "guards": [
+        "原银监会",
+        "原银保监会",
+        "撤销",
+        "改革前",
+        "时期",
+        "年代"
+      ],
+      "replace_with": "国家金融监督管理总局"
+    },
+    {
+      "id": "GN-007",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "工商局(?!门)",
+      "suggestion": "2018年市场监管改革后不再保留工商局，其职责整合入\"市场监督管理局\"。",
+      "source": "2018年党和国家机构改革方案公开信息（整理稿）",
+      "replace_with": "市场监督管理局"
+    },
+    {
+      "id": "GN-008",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "计生委(?!门)",
+      "suggestion": "原计划生育部门职责已并入卫生健康部门，现称\"国家卫生健康委员会\"（及地方卫生健康委员会）。",
+      "source": "机构改革公开信息（整理稿）",
+      "replace_with": "国家卫生健康委员会"
+    },
+    {
+      "id": "CW-001",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "迫不急待",
+      "suggestion": "规范词形为\"迫不及待\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "迫不及待"
+    },
+    {
+      "id": "CW-002",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "一如继往",
+      "suggestion": "规范词形为\"一如既往\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "一如既往"
+    },
+    {
+      "id": "CW-003",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "甘败下风",
+      "suggestion": "规范词形为\"甘拜下风\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "甘拜下风"
+    },
+    {
+      "id": "CW-004",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "金榜提名",
+      "suggestion": "表示考中应作\"金榜题名\"；\"提名\"指推荐候选人。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "金榜题名"
+    },
+    {
+      "id": "CW-005",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "谈笑风声",
+      "suggestion": "规范词形为\"谈笑风生\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "谈笑风生"
+    },
+    {
+      "id": "CW-006",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "饮鸠止渴",
+      "suggestion": "规范词形为\"饮鸩止渴\"（鸩：毒酒）。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "饮鸩止渴"
+    },
+    {
+      "id": "CW-007",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "世外桃园",
+      "suggestion": "规范词形为\"世外桃源\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "世外桃源"
+    },
+    {
+      "id": "CW-008",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "一股作气",
+      "suggestion": "规范词形为\"一鼓作气\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "一鼓作气"
+    },
+    {
+      "id": "CW-009",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "悬梁刺骨",
+      "suggestion": "规范词形为\"悬梁刺股\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "悬梁刺股"
+    },
+    {
+      "id": "CW-010",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "好象",
+      "suggestion": "规范词形为\"好像\"。",
+      "source": "《现代汉语词典》推荐词形（整理稿）",
+      "replace_with": "好像"
+    },
+    {
+      "id": "CW-011",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "度过难关",
+      "suggestion": "\"渡过难关\"为规范用法；\"度\"多用于时间（欢度佳节）。",
+      "source": "《现代汉语词典》用法辨析（整理稿）",
+      "replace_with": "渡过难关"
+    },
+    {
+      "id": "CW-012",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "布署",
+      "suggestion": "规范词形为\"部署\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "部署"
+    },
+    {
+      "id": "CW-013",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "通货膨涨",
+      "suggestion": "规范词形为\"通货膨胀\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "通货膨胀"
+    },
+    {
+      "id": "CW-014",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "针贬",
+      "suggestion": "规范词形为\"针砭\"（砭：古代治病石针）。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "针砭"
+    },
+    {
+      "id": "CW-015",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "坐阵",
+      "suggestion": "规范词形为\"坐镇\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "坐镇"
+    },
+    {
+      "id": "CW-016",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "震憾",
+      "suggestion": "规范词形为\"震撼\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "震撼"
+    },
+    {
+      "id": "CW-017",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "烦燥",
+      "suggestion": "规范词形为\"烦躁\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "烦躁"
+    },
+    {
+      "id": "CW-018",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "既使",
+      "suggestion": "规范词形为\"即使\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "即使"
+    },
+    {
+      "id": "CW-019",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "穿流不息",
+      "suggestion": "规范词形为\"川流不息\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "川流不息"
+    },
+    {
+      "id": "CW-020",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "相形见拙",
+      "suggestion": "规范成语为\"相形见绌\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "相形见绌"
+    },
+    {
+      "id": "CW-021",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "旁证博引",
+      "suggestion": "规范成语为\"旁征博引\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "旁征博引"
+    },
+    {
+      "id": "CW-022",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "消声匿迹",
+      "suggestion": "规范成语为\"销声匿迹\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "销声匿迹"
+    },
+    {
+      "id": "CW-023",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "稍侯",
+      "suggestion": "表示等候应作\"稍候\"；\"侯\"为姓氏或爵位。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "稍候"
+    },
+    {
+      "id": "CW-024",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "气侯",
+      "suggestion": "规范词形为\"气候\"。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "气候"
+    },
+    {
+      "id": "CW-025",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "时侯",
+      "suggestion": "规范词形为\"时候\"。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "时候"
+    },
+    {
+      "id": "CW-026",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "松驰",
+      "suggestion": "规范词形为\"松弛\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "松弛"
+    },
+    {
+      "id": "CW-027",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "装璜",
+      "suggestion": "规范词形为\"装潢\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "装潢"
+    },
+    {
+      "id": "CW-028",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "峻工",
+      "suggestion": "规范词形为\"竣工\"。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "竣工"
+    },
+    {
+      "id": "CW-029",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "一愁莫展",
+      "suggestion": "规范成语为\"一筹莫展\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "一筹莫展"
+    },
+    {
+      "id": "CW-030",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "鬼鬼崇崇",
+      "suggestion": "规范成语为\"鬼鬼祟祟\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "鬼鬼祟祟"
+    },
+    {
+      "id": "CW-031",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "义气用事",
+      "suggestion": "规范成语为\"意气用事\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "意气用事"
+    },
+    {
+      "id": "CW-032",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "水笼头",
+      "suggestion": "规范词形为\"水龙头\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "水龙头"
+    },
+    {
+      "id": "CW-033",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "入场卷",
+      "suggestion": "规范词形为\"入场券\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "入场券"
+    },
+    {
+      "id": "CW-034",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "作崇",
+      "suggestion": "规范词形为\"作祟\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "作祟"
+    },
+    {
+      "id": "CW-035",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "脉博",
+      "suggestion": "规范词形为\"脉搏\"。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "脉搏"
+    },
+    {
+      "id": "CW-036",
+      "category": "易错词",
+      "severity": "C",
+      "type": "literal",
+      "pattern": "其它",
+      "suggestion": "出版物中统一用\"其他\"（推荐词形）。",
+      "source": "《现代汉语词典》推荐词形（整理稿）",
+      "replace_with": "其他"
+    },
+    {
+      "id": "CW-037",
+      "category": "易错词",
+      "severity": "C",
+      "type": "literal",
+      "pattern": "急待",
+      "suggestion": "推荐词形为\"亟待\"。",
+      "source": "《现代汉语词典》推荐词形（整理稿）",
+      "replace_with": "亟待"
+    },
+    {
+      "id": "CW-038",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "竞标赛",
+      "suggestion": "表示体育赛事应作\"锦标赛\"；\"竞标\"指投标竞争。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "锦标赛"
+    },
+    {
+      "id": "CW-039",
+      "category": "易错词",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "截止(?=[0-9０-９年月日])",
+      "suggestion": "\"截止\"不能直接带日期宾语，表示到某一时间点应作\"截至\"；\"截止\"用于\"报名截止\"\"截止日期\"等。",
+      "source": "《现代汉语词典》用法辨析（整理稿）",
+      "guards": [
+        "截止到",
+        "截止日期",
+        "截止时间",
+        "截止日"
+      ],
+      "replace_with": "截至"
+    },
+    {
+      "id": "CW-040",
+      "category": "易错词",
+      "severity": "C",
+      "type": "literal",
+      "pattern": "份量",
+      "suggestion": "推荐词形为\"分量\"。",
+      "source": "《现代汉语词典》推荐词形（整理稿）",
+      "replace_with": "分量"
+    },
+    {
+      "id": "CW-041",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "按纳不住",
+      "suggestion": "规范词形为\"按捺不住\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "按捺不住"
+    },
+    {
+      "id": "CW-042",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "默守成规",
+      "suggestion": "规范成语为\"墨守成规\"（墨：墨子善守）。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "墨守成规"
+    },
+    {
+      "id": "CW-043",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "相辅相承",
+      "suggestion": "规范成语为\"相辅相成\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "相辅相成"
+    },
+    {
+      "id": "CW-044",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "关怀倍至",
+      "suggestion": "规范词形为\"关怀备至\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "关怀备至"
+    },
+    {
+      "id": "CW-045",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "巧夺天功",
+      "suggestion": "规范成语为\"巧夺天工\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "巧夺天工"
+    },
+    {
+      "id": "CW-046",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "张灯结采",
+      "suggestion": "规范成语为\"张灯结彩\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "张灯结彩"
+    },
+    {
+      "id": "CW-047",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "哈蜜瓜",
+      "suggestion": "规范词形为\"哈密瓜\"（因新疆哈密得名）。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "哈密瓜"
+    },
+    {
+      "id": "CW-048",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "迁徒",
+      "suggestion": "规范词形为\"迁徙\"（徙：迁移；徒：徒劳、徒弟）。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "迁徙"
+    },
+    {
+      "id": "CW-049",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "浪废",
+      "suggestion": "规范词形为\"浪费\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "浪费"
+    },
+    {
+      "id": "CW-050",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "名信片",
+      "suggestion": "规范词形为\"明信片\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "明信片"
+    },
+    {
+      "id": "CW-051",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "修茸",
+      "suggestion": "规范词形为\"修缮\"（葺：用茅草覆盖房顶，修葺亦可；\"修茸\"为误写）。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "修缮"
+    },
+    {
+      "id": "CW-052",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "沓无音信",
+      "suggestion": "规范成语为\"杳无音信\"（杳：无影无声）。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "杳无音信"
+    },
+    {
+      "id": "CW-053",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "幅射",
+      "suggestion": "规范词形为\"辐射\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "辐射"
+    },
+    {
+      "id": "CW-054",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "泊来品",
+      "suggestion": "规范词形为\"舶来品\"（舶：大船）。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "舶来品"
+    },
+    {
+      "id": "CW-055",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "拚搏",
+      "suggestion": "规范词形为\"拼搏\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "拼搏"
+    },
+    {
+      "id": "CW-056",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "束搏",
+      "suggestion": "规范词形为\"束缚\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "束缚"
+    },
+    {
+      "id": "CW-057",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "罗嗦",
+      "suggestion": "推荐词形为\"啰嗦\"。",
+      "source": "《现代汉语词典》推荐词形（整理稿）",
+      "replace_with": "啰嗦"
+    },
+    {
+      "id": "CW-058",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "重覆",
+      "suggestion": "规范词形为\"重复\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "重复"
+    },
+    {
+      "id": "CW-059",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "秘决",
+      "suggestion": "规范词形为\"秘诀\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "秘诀"
+    },
+    {
+      "id": "CW-060",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "竞然",
+      "suggestion": "表示出乎意料应作\"竟然\"；\"竞\"用于竞争、竞赛。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "竟然"
+    },
+    {
+      "id": "CW-061",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "竟赛",
+      "suggestion": "规范词形为\"竞赛\"。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "竞赛"
+    },
+    {
+      "id": "CW-062",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "俱备",
+      "suggestion": "规范词形为\"具备\"（\"样样俱备\"等固定用法除外）。",
+      "source": "《现代汉语词典》用法辨析（整理稿）",
+      "guards": [
+        "样样",
+        "一应",
+        "俱全"
+      ],
+      "replace_with": "具备"
+    },
+    {
+      "id": "CW-063",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "面面具到",
+      "suggestion": "规范成语为\"面面俱到\"。",
+      "source": "公开常见编校差错对照表（整理稿）",
+      "replace_with": "面面俱到"
+    },
+    {
+      "id": "CW-064",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "书藉",
+      "suggestion": "规范词形为\"书籍\"。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "书籍"
+    },
+    {
+      "id": "CW-065",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "狼籍",
+      "suggestion": "规范成语为\"狼藉\"。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "狼藉"
+    },
+    {
+      "id": "CW-066",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "干躁",
+      "suggestion": "规范词形为\"干燥\"（燥：缺水；躁：急躁）。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "干燥"
+    },
+    {
+      "id": "CW-067",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "枯躁",
+      "suggestion": "规范词形为\"枯燥\"。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "枯燥"
+    },
+    {
+      "id": "BT-009",
+      "category": "禁用词与规范用语",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "屌丝",
+      "suggestion": "网络低俗用语，规范报道应改为中性表述（如\"草根\"\"普通青年\"）。",
+      "source": "公开报道规范用语要求（整理稿）"
+    },
+    {
+      "id": "GN-009",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "邮电部(?!门)",
+      "suggestion": "原邮电部1998年撤销：电信监管职责现属工业和信息化部，邮政监管职责属国家邮政局。",
+      "source": "国务院机构改革公开信息（整理稿）",
+      "replace_with": "工业和信息化部"
+    },
+    {
+      "id": "GN-010",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "外经贸部(?!门)",
+      "suggestion": "原对外贸易经济合作部2003年撤销，职责并入商务部。",
+      "source": "国务院机构改革公开信息（整理稿）",
+      "replace_with": "商务部"
+    },
+    {
+      "id": "GN-011",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "劳动和社会保障部(?!门)",
+      "suggestion": "2008年与人事部合并组建\"人力资源和社会保障部\"。",
+      "source": "2018年党和国家机构改革方案公开信息（整理稿）",
+      "replace_with": "人力资源和社会保障部"
+    },
+    {
+      "id": "GN-012",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "质检总局",
+      "suggestion": "原国家质量监督检验检疫总局2018年撤销，职责并入国家市场监督管理总局。",
+      "source": "2018年党和国家机构改革方案公开信息（整理稿）",
+      "replace_with": "国家市场监督管理总局"
+    },
+    {
+      "id": "GN-013",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "民航总局",
+      "suggestion": "2008年改组为\"中国民用航空局\"，由交通运输部管理。",
+      "source": "国务院机构改革公开信息（整理稿）",
+      "replace_with": "中国民用航空局"
+    },
+    {
+      "id": "GN-014",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "建设部(?!门)",
+      "suggestion": "2008年组建\"住房和城乡建设部\"，不再保留建设部。",
+      "source": "国务院机构改革公开信息（整理稿）",
+      "replace_with": "住房和城乡建设部"
+    },
+    {
+      "id": "GN-015",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "铁道部(?!门)",
+      "suggestion": "2013年撤销铁道部，铁路行政管理职责并入交通运输部，企业经营职责组建中国铁路总公司。",
+      "source": "国务院机构改革公开信息（整理稿）",
+      "replace_with": "交通运输部"
+    },
+    {
+      "id": "GN-016",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "regex",
+      "pattern": "卫生部(?!门)",
+      "suggestion": "2013年组建国家卫生和计划生育委员会，2018年改组为\"国家卫生健康委员会\"。",
+      "source": "机构改革公开信息（整理稿）",
+      "replace_with": "国家卫生健康委员会"
+    },
+    {
+      "id": "GN-017",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "安监总局",
+      "suggestion": "原国家安全生产监督管理总局2018年撤销，职责并入应急管理部。",
+      "source": "2018年党和国家机构改革方案公开信息（整理稿）",
+      "replace_with": "应急管理部"
+    },
+    {
+      "id": "GN-018",
+      "category": "称谓与专名",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "环保总局",
+      "suggestion": "原国家环境保护总局2008年升格为环境保护部，2018年改称\"生态环境部\"。",
+      "source": "机构改革公开信息（整理稿）",
+      "replace_with": "生态环境部"
+    },
+    {
+      "id": "CW-068",
+      "category": "易错词",
+      "severity": "B",
+      "type": "literal",
+      "pattern": "疏竣",
+      "suggestion": "规范词形为\"疏浚\"（浚：疏通水道）。",
+      "source": "形近字辨析（整理稿）",
+      "replace_with": "疏浚"
+    }
+  ]
+}

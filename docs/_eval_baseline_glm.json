@@ -1,0 +1,1877 @@
+{
+ "summary": {
+  "labels": 71,
+  "tp": 42,
+  "preds": 117,
+  "precision": 0.359,
+  "recall": 0.5915,
+  "f1": 0.4468,
+  "severity_accuracy": 1.0,
+  "false_pos_total": 75,
+  "c_metrics": {
+   "labels": 10,
+   "tp": 1,
+   "preds": 8,
+   "precision": 0.125,
+   "recall": 0.1,
+   "f1": 0.1111,
+   "noise_total": 7
+  },
+  "llm_calls_total": 135,
+  "elapsed_ms_total": 574003
+ },
+ "results": [
+  {
+   "id": "M01",
+   "n_labels": 2,
+   "n_preds": 1,
+   "n_tp": 1,
+   "missed": [
+    "！！"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 8645
+  },
+  {
+   "id": "M02",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "调整,"
+   ],
+   "false_pos": [
+    {
+     "text": "提供自习座位八十个",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7580
+  },
+  {
+   "id": "M03",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "减少了2倍"
+   ],
+   "false_pos": [
+    {
+     "text": "报名人数达到二点六万人",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9475
+  },
+  {
+   "id": "M04",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "步道全长一点八公里",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "其它时段的投喂行为将被现场劝阻（夜间园区不对外开放。",
+     "cat": "语法搭配",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 2,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9120
+  },
+  {
+   "id": "M05",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "30日,"
+   ],
+   "false_pos": [
+    {
+     "text": "配有直流快充桩四十根、交流慢充桩六十根",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 8035
+  },
+  {
+   "id": "M06",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [
+    "度过难关",
+    "..."
+   ],
+   "false_pos": [
+    {
+     "text": "全村三十七家民宿平均入住率达到九成",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "生意惨淡",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 8360
+  },
+  {
+   "id": "M07",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "国际青少年机器人邀请赛昨日在会展中心闭幕，来自十二个国家和地区的一百零六支队伍参赛，竞速与创意两个赛项各决出金奖三名。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9164
+  },
+  {
+   "id": "M08",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "首期覆盖十二家影院",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "残废",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9839
+  },
+  {
+   "id": "M09",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "老外"
+   ],
+   "false_pos": [
+    {
+     "text": "木版年画、糖画、扎染等九个项目的传承人到校授课",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9317
+  },
+  {
+   "id": "M10",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "城南青年创业市集周末开市，一百二十个摊位汇聚手作、文创、轻食等业态，首日客流突破三万人次。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 10219
+  },
+  {
+   "id": "M11",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "一愁莫展"
+   ],
+   "false_pos": [
+    {
+     "text": "新增跌倒监测、用药提醒两项功能",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 10071
+  },
+  {
+   "id": "M12",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "施工期间,"
+   ],
+   "false_pos": [
+    {
+     "text": "滨河绿地改造工程全线完工开放，新增健身步道四公里、儿童活动区两处，夜间照明覆盖率达到百分之百。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 13323
+  },
+  {
+   "id": "M13",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [
+    "台湾政府"
+   ],
+   "false_pos": [
+    {
+     "text": "六十名营员将围绕科技、农业、文创三个主题参访五座城市",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 1,
+   "llm_calls": 1,
+   "elapsed_ms": 11094
+  },
+  {
+   "id": "M14",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [
+    "文化部"
+   ],
+   "false_pos": [
+    {
+     "text": "始建于清末的仓前老街昨日完成修缮重新开放，工程遵循修旧如旧原则，四十六处历史建筑完成结构加固与立面修复。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 1,
+   "c_tp": 1,
+   "c_preds": 1,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 11718
+  },
+  {
+   "id": "M15",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "工商局"
+   ],
+   "false_pos": [
+    {
+     "text": "汇金商圈周末客流环比回升两成",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 4966
+  },
+  {
+   "id": "M16",
+   "n_labels": 3,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "凯旋归来",
+    "免费赠送"
+   ],
+   "false_pos": [
+    {
+     "text": "基础文案工作",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 8196
+  },
+  {
+   "id": "M17",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "运行数据提高了一个新的高度"
+   ],
+   "false_pos": [
+    {
+     "text": "装机容量一点二兆瓦",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7309
+  },
+  {
+   "id": "M18",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "亲眼目睹"
+   ],
+   "false_pos": [
+    {
+     "text": "主城区共享单车焕新投放启动，首批更换新车八千辆，全部配备智能中控锁，旧车将分批回收拆解。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9013
+  },
+  {
+   "id": "M19",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "每年可节约自来水六百吨",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "学校同时将雨水收集装置纳入科学课实践环节",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 5604
+  },
+  {
+   "id": "M20",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "长者餐试运行两周以来日均供餐一百四十份",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7046
+  },
+  {
+   "id": "M21",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "二十家摊主带来纸艺、陶艺与香薰产品",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "淘到心仪的手作好物",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7725
+  },
+  {
+   "id": "M22",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "市青少年宫航模训练营昨日开营，首期四十名学员将在五天营期内学习空气动力学基础、模型组装与户外试飞安全规范。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9114
+  },
+  {
+   "id": "M23",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "类似的地名旧译还有多处，编辑在改稿时应逐条核对权威译名手册，避免沿用过时称谓。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 12461
+  },
+  {
+   "id": "M24",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "截止12月31日",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7633
+  },
+  {
+   "id": "M25",
+   "n_labels": 4,
+   "n_preds": 3,
+   "n_tp": 2,
+   "missed": [
+    "迫不急待",
+    "！！"
+   ],
+   "false_pos": [
+    {
+     "text": "汇金会展中心本月承接三场大型展会，累计观众超过五万人次，主办方预计全年展览面积将突破十万平方米。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 15744
+  },
+  {
+   "id": "M26",
+   "n_labels": 4,
+   "n_preds": 4,
+   "n_tp": 2,
+   "missed": [
+    "。。",
+    "好象"
+   ],
+   "false_pos": [
+    {
+     "text": "今年被列入老旧小区改造计划",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "孩子们只好在车棚里写作业",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 2
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 17209
+  },
+  {
+   "id": "M27",
+   "n_labels": 4,
+   "n_preds": 4,
+   "n_tp": 3,
+   "missed": [
+    "20日,"
+   ],
+   "false_pos": [
+    {
+     "text": "市公交集团本周新投放纯电动公交车四十辆，全市新能源公交占比提高到六成，充电场站同步扩容。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 15641
+  },
+  {
+   "id": "M28",
+   "n_labels": 2,
+   "n_preds": 3,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "园方介绍，菊展免费开放，其它展区的盆景艺术展同期举行，团体讲解可通过服务中心预约，参观高峰集中在周末，建议错峰前往。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 13094
+  },
+  {
+   "id": "M29",
+   "n_labels": 3,
+   "n_preds": 4,
+   "n_tp": 3,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "城南非遗工坊体验馆昨日开馆，设木版年画、掐丝珐琅、绳结编织等十个体验区，首日接待市民八百余人次。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 2,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 17939
+  },
+  {
+   "id": "M30",
+   "n_labels": 3,
+   "n_preds": 4,
+   "n_tp": 2,
+   "missed": [
+    "截止"
+   ],
+   "false_pos": [
+    {
+     "text": "十六支村队激战半月",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "资金使用情况及其它事项均已张榜公示",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 2
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 16291
+  },
+  {
+   "id": "M31",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 6656
+  },
+  {
+   "id": "M32",
+   "n_labels": 3,
+   "n_preds": 2,
+   "n_tp": 2,
+   "missed": [
+    "布署"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 11829
+  },
+  {
+   "id": "M33",
+   "n_labels": 3,
+   "n_preds": 1,
+   "n_tp": 1,
+   "missed": [
+    "幅射",
+    "布署"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7818
+  },
+  {
+   "id": "M34",
+   "n_labels": 1,
+   "n_preds": 3,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "线上购票将于12月20日截止",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "新能源汽车占比过半",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 7781
+  },
+  {
+   "id": "M35",
+   "n_labels": 1,
+   "n_preds": 3,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "藏书十二万册，阅览座位八百个。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "两千余名居民前来打卡",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 11071
+  },
+  {
+   "id": "M36",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [
+    "青穗计划"
+   ],
+   "false_pos": [
+    {
+     "text": "每点配备两名专职辅导老师和若干志愿者",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 10956
+  },
+  {
+   "id": "M37",
+   "n_labels": 1,
+   "n_preds": 3,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "东湖景观桥改建工程本月开工，施工期间行人从临时便桥通行，非机动车绕行湖滨路，工程预计明年五月竣工。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "旧桥栏杆锈蚀严重，存在安全隐患，改建将保留原桥的石拱造型，拓宽人行道并增设夜间照明，尽量减少对市民休憩的影响。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 12493
+  },
+  {
+   "id": "M38",
+   "n_labels": 1,
+   "n_preds": 3,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "镇域公交一体化改革首月成绩单公布：新开通镇村公交线路六条，日均运送乘客三千二百人次，群众出行成本平均下降四成。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "淘汰老旧柴油车十八辆，更新为纯电动公交",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 15009
+  },
+  {
+   "id": "M39",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "本市二十余家科技企业",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 10359
+  },
+  {
+   "id": "M40",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "邻聚里社区活动室的周末微影院已开办一年",
+     "cat": "事实性",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "大家聚在一起看电影，比在家看电视热闹多了。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7213
+  },
+  {
+   "id": "M41",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "一张残损的书页在指尖重获新生",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "年均修复古籍两百余册",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 8253
+  },
+  {
+   "id": "M42",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "实验小学的屋顶农场迎来收获季，学生们把亲手种出的萝卜和青菜称重、记录、打包，送到学校食堂与社区长者饭堂。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "收成怎么分配由学生议事会讨论决定",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 10475
+  },
+  {
+   "id": "M43",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "云顶索道利用淡季停运检修周，对全线支架、缆绳与轿厢做了全面检测，检测数据同步归档，为冬季运营高峰做准备。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "索道每天运营前都要进行空载试运行，关键部件实行寿命台账管理，多年来保持安全运行记录。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 12073
+  },
+  {
+   "id": "M44",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "农特产品也能就地寄出",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "村里还培训了两名兼职配送员，为行动不便的老人送件上门。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 8472
+  },
+  {
+   "id": "M45",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "观测木星与月球环形山",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "活动持续到深夜，协会成员还讲解了光污染对观星的影响，主办方表示观星活动每季度举办一次，下一场将聚焦冬季亮星。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7630
+  },
+  {
+   "id": "M46",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "周五晚收拍",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "采用五场三胜制",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 6419
+  },
+  {
+   "id": "M47",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 6631
+  },
+  {
+   "id": "M48",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "居民家中温度稳定在二十度上下",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "供电部门为片区新增了一台专用变压器，并对台区线路做了增容改造，保障取暖负荷高峰时段的用电需求，应急抢修队伍全天待命。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7295
+  },
+  {
+   "id": "M49",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "创办于上世纪五十年代的和平理发店完成改造重新开业",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 4117
+  },
+  {
+   "id": "M50",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "学员平均年龄二十六岁，最年长的学员五十岁。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 10784
+  },
+  {
+   "id": "M51",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "主干道沿线的二十座老旧候车亭完成更换，新候车亭加装了遮阳棚与夜间照明，站牌信息同步更新为电子墨水屏，班车到站时间一目了然。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "公交公司介绍，候车亭改造结合了无障碍需求，设置了低位信息牌与盲文站牌，后续将根据乘客反馈逐步优化座椅布局。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 13081
+  },
+  {
+   "id": "M52",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "环保部这个旧称是错误表述，应称生态环境部；来稿中类似问题还有多处，请编辑注意核对。",
+     "cat": "一般差错",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7649
+  },
+  {
+   "id": "M53",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "迫不急待",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "好象",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 4288
+  },
+  {
+   "id": "M54",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "概数中间不加顿号，比如三、四天应写作三四天；并列的年级表述则要结合语境判断。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 8478
+  },
+  {
+   "id": "M55",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "截至与截止，前者可直接带日期宾语，如截至12月31日；截止则用于截止日期、报名截止等固定搭配。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 7217
+  },
+  {
+   "id": "M56",
+   "n_labels": 2,
+   "n_preds": 1,
+   "n_tp": 1,
+   "missed": [
+    "高峰时段的接待能力得到明显改善"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 5022
+  },
+  {
+   "id": "M57",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "亲眼目睹"
+   ],
+   "false_pos": [
+    {
+     "text": "行动效果超出预期",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9003
+  },
+  {
+   "id": "M58",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "文物卡片的考据工作正在推进",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 9756
+  },
+  {
+   "id": "M59",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "全民健身步道延长段开放后，沿线社区的晨练人数增加了将近三成，步道沿线的绿化景观也同步提升。",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 6432
+  },
+  {
+   "id": "M60",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "这得益于让课程贴近需求的做法得到了坚持"
+   ],
+   "false_pos": [
+    {
+     "text": "手机摄影班名额半天即告满员",
+     "cat": "B",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "refusals": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 8798
+  }
+ ]
+}

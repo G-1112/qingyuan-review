@@ -1,0 +1,1774 @@
+{
+ "summary": {
+  "labels": 71,
+  "tp": 55,
+  "preds": 122,
+  "precision": 0.4508,
+  "recall": 0.7746,
+  "f1": 0.5699,
+  "severity_accuracy": 0.9636,
+  "false_pos_total": 67,
+  "c_metrics": {
+   "labels": 10,
+   "tp": 0,
+   "preds": 62,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "noise_total": 62
+  },
+  "llm_calls_total": 136,
+  "elapsed_ms_total": 122405
+ },
+ "results": [
+  {
+   "id": "M01",
+   "n_labels": 2,
+   "n_preds": 3,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "一百二十余件",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1780
+  },
+  {
+   "id": "M02",
+   "n_labels": 2,
+   "n_preds": 3,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "二十二时",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1015
+  },
+  {
+   "id": "M03",
+   "n_labels": 2,
+   "n_preds": 3,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "二点六万人",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2444
+  },
+  {
+   "id": "M04",
+   "n_labels": 0,
+   "n_preds": 5,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "一点八公里",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "四处",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "十六块",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "其它时段",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    },
+    {
+     "text": "现场劝阻（夜间园区不对外开放。",
+     "cat": "标点",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 2,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1861
+  },
+  {
+   "id": "M05",
+   "n_labels": 2,
+   "n_preds": 4,
+   "n_tp": 1,
+   "missed": [
+    "30日,"
+   ],
+   "false_pos": [
+    {
+     "text": "四十根",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "六十根",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "一百辆",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1756
+  },
+  {
+   "id": "M06",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [
+    "..."
+   ],
+   "false_pos": [
+    {
+     "text": "三十七家",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1577
+  },
+  {
+   "id": "M07",
+   "n_labels": 1,
+   "n_preds": 4,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "十二个国家和地区",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "一百零六支队伍",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "金奖三名",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1829
+  },
+  {
+   "id": "M08",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1599
+  },
+  {
+   "id": "M09",
+   "n_labels": 2,
+   "n_preds": 1,
+   "n_tp": 1,
+   "missed": [
+    "老外"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 3,
+   "c_noise": 3,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2374
+  },
+  {
+   "id": "M10",
+   "n_labels": 1,
+   "n_preds": 3,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "一百二十个摊位",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "未来每季度举办一届",
+     "cat": "语法搭配",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2117
+  },
+  {
+   "id": "M11",
+   "n_labels": 2,
+   "n_preds": 3,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "八个",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "A"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1693
+  },
+  {
+   "id": "M12",
+   "n_labels": 2,
+   "n_preds": 4,
+   "n_tp": 1,
+   "missed": [
+    "施工期间,"
+   ],
+   "false_pos": [
+    {
+     "text": "四公里",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "两处",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "百分之百",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1320
+  },
+  {
+   "id": "M13",
+   "n_labels": 1,
+   "n_preds": 4,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "六十名",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "五座城市",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "九天",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1688
+  },
+  {
+   "id": "M14",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [
+    "文化部"
+   ],
+   "false_pos": [
+    {
+     "text": "四十六处",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "份量",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2334
+  },
+  {
+   "id": "M15",
+   "n_labels": 2,
+   "n_preds": 1,
+   "n_tp": 1,
+   "missed": [
+    "工商局"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1579
+  },
+  {
+   "id": "M16",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 2,
+   "missed": [
+    "免费赠送"
+   ],
+   "false_pos": [
+    {
+     "text": "会否",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2817
+  },
+  {
+   "id": "M17",
+   "n_labels": 2,
+   "n_preds": 4,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "一点二兆瓦",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "一百三十万千瓦时",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2404
+  },
+  {
+   "id": "M18",
+   "n_labels": 2,
+   "n_preds": 4,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "八千辆",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "六、七个街道",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1908
+  },
+  {
+   "id": "M19",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "六百吨",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1426
+  },
+  {
+   "id": "M20",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "六十岁以上",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "一百四十份",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1182
+  },
+  {
+   "id": "M21",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "每月一期",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1101
+  },
+  {
+   "id": "M22",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "试飞成果",
+     "cat": "事实性/用词不当",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1806
+  },
+  {
+   "id": "M23",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1412
+  },
+  {
+   "id": "M24",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "稿期延误",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2240
+  },
+  {
+   "id": "M25",
+   "n_labels": 4,
+   "n_preds": 4,
+   "n_tp": 4,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 3,
+   "c_noise": 3,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 2645
+  },
+  {
+   "id": "M26",
+   "n_labels": 4,
+   "n_preds": 5,
+   "n_tp": 4,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "六百二十户",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 3,
+   "c_noise": 3,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 4203
+  },
+  {
+   "id": "M27",
+   "n_labels": 4,
+   "n_preds": 4,
+   "n_tp": 3,
+   "missed": [
+    "截止"
+   ],
+   "false_pos": [
+    {
+     "text": "四十辆",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 3470
+  },
+  {
+   "id": "M28",
+   "n_labels": 2,
+   "n_preds": 3,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "其它展区",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 2247
+  },
+  {
+   "id": "M29",
+   "n_labels": 3,
+   "n_preds": 6,
+   "n_tp": 3,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "八百余人次",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "份量",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 3
+    },
+    {
+     "text": "其它",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 3
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 2,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 3690
+  },
+  {
+   "id": "M30",
+   "n_labels": 3,
+   "n_preds": 7,
+   "n_tp": 3,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "十六支",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "两千余名",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "村委会介绍",
+     "cat": "语法搭配",
+     "sev": "B",
+     "rule": null,
+     "para": 2
+    },
+    {
+     "text": "其它事项",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 2
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 1,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 4,
+   "elapsed_ms": 3171
+  },
+  {
+   "id": "M31",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1695
+  },
+  {
+   "id": "M32",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 3,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 5,
+   "c_noise": 5,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1922
+  },
+  {
+   "id": "M33",
+   "n_labels": 3,
+   "n_preds": 3,
+   "n_tp": 3,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1703
+  },
+  {
+   "id": "M34",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [
+    "线上购票将于12月28日截止"
+   ],
+   "false_pos": [
+    {
+     "text": "四十多个品牌",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 2387
+  },
+  {
+   "id": "M35",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [
+    "藏书已达十五万册"
+   ],
+   "false_pos": [
+    {
+     "text": "两千余名",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 1960
+  },
+  {
+   "id": "M36",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [
+    "青穗计划"
+   ],
+   "false_pos": [
+    {
+     "text": "小学一至三年级",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "街道办介绍",
+     "cat": "语法搭配",
+     "sev": "B",
+     "rule": null,
+     "para": 2
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 3,
+   "c_noise": 3,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 3370
+  },
+  {
+   "id": "M37",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [
+    "景观桥改建预计下月完工"
+   ],
+   "false_pos": [
+    {
+     "text": "明年五月",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "休憩",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 3371
+  },
+  {
+   "id": "M38",
+   "n_labels": 1,
+   "n_preds": 2,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "淘汰老旧柴油车十八辆",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 5,
+   "c_noise": 5,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 3063
+  },
+  {
+   "id": "M39",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [
+    "主题展展期为两个月"
+   ],
+   "false_pos": [
+    {
+     "text": "每日九时至十七时",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 3,
+   "elapsed_ms": 4024
+  },
+  {
+   "id": "M40",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1534
+  },
+  {
+   "id": "M41",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1058
+  },
+  {
+   "id": "M42",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1351
+  },
+  {
+   "id": "M43",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "实行寿命台账管理",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1947
+  },
+  {
+   "id": "M44",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1232
+  },
+  {
+   "id": "M45",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "月球环形山",
+     "cat": "事实性差错",
+     "sev": "A",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2443
+  },
+  {
+   "id": "M46",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "五场三胜制",
+     "cat": "事实性/术语",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1749
+  },
+  {
+   "id": "M47",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 2,
+   "c_noise": 2,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1738
+  },
+  {
+   "id": "M48",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "二十度",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1261
+  },
+  {
+   "id": "M49",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1373
+  },
+  {
+   "id": "M50",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "二十六岁",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "五十岁",
+     "cat": "数字用法",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2296
+  },
+  {
+   "id": "M51",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "班车到站时间",
+     "cat": "词语误用",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "公交公司介绍，",
+     "cat": "语法搭配",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2234
+  },
+  {
+   "id": "M52",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "专栏编辑提醒，涉及机构改革的旧称，引用历史文件时须注明年代，避免读者误解。",
+     "cat": "标点",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1765
+  },
+  {
+   "id": "M53",
+   "n_labels": 0,
+   "n_preds": 2,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "迫不急待",
+     "cat": "错别字",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    },
+    {
+     "text": "好象",
+     "cat": "错别字",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2007
+  },
+  {
+   "id": "M54",
+   "n_labels": 0,
+   "n_preds": 1,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "三、四天",
+     "cat": "标点",
+     "sev": "B",
+     "rule": null,
+     "para": 0
+    }
+   ],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 2362
+  },
+  {
+   "id": "M55",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1289
+  },
+  {
+   "id": "M56",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "missed": [
+    "高峰时段的接待能力得到明显改善",
+    "能否快速学会游泳，取决于教练的指导水平"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1650
+  },
+  {
+   "id": "M57",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1432
+  },
+  {
+   "id": "M58",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1970
+  },
+  {
+   "id": "M59",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1560
+  },
+  {
+   "id": "M60",
+   "n_labels": 2,
+   "n_preds": 1,
+   "n_tp": 1,
+   "missed": [
+    "这得益于让课程贴近需求的做法得到了坚持"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 2,
+   "elapsed_ms": 1971
+  }
+ ]
+}

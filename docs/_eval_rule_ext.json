@@ -1,0 +1,296 @@
+{
+ "summary": {
+  "labels": 17,
+  "tp": 10,
+  "preds": 10,
+  "precision": 1.0,
+  "recall": 0.5882,
+  "f1": 0.7407,
+  "severity_accuracy": 1.0,
+  "false_pos_total": 0,
+  "c_metrics": {
+   "labels": 0,
+   "tp": 0,
+   "preds": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "noise_total": 0
+  },
+  "llm_calls_total": 0,
+  "elapsed_ms_total": 54,
+  "wall_ms": 5788
+ },
+ "results": [
+  {
+   "id": "EX01",
+   "n_labels": 3,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    2
+   ],
+   "missed": [
+    "预计签约项目将有望超过30个"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 47
+  },
+  {
+   "id": "EX02",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 1
+  },
+  {
+   "id": "EX03",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 1
+  },
+  {
+   "id": "EX04",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 1
+  },
+  {
+   "id": "EX05",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "能否实现\"全年常绿、四季有花\"的景观目标，取决于后续养护资金的持续投入",
+    "项目累计总投资2.3亿元"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 1
+  },
+  {
+   "id": "EX06",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 1
+  },
+  {
+   "id": "EX07",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 2,
+   "llm_calls": 0,
+   "elapsed_ms": 1
+  },
+  {
+   "id": "EX08",
+   "n_labels": 3,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    1,
+    2
+   ],
+   "missed": [
+    "香港政府"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 1
+  },
+  {
+   "id": "EX09",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "苗族人似乎天生就有一双巧手",
+    "围绕苗绣技艺传承为主题"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  },
+  {
+   "id": "EX10",
+   "n_labels": 2,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [
+    "7月21日市防汛抗旱指挥部才启动防汛Ⅲ级应急响应"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 0,
+   "elapsed_ms": 0
+  }
+ ]
+}

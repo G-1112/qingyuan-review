@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>清源审校 · 第二标注者标注工具</title>
+<style>
+  :root { --bd:#d4d7e0; --tx:#1c2333; --sub:#737fa1; --ac:#081f5c; --mark:#ffe28a; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 15px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif; color: var(--tx); background:#f4f5f8; height:100vh; display:flex; flex-direction:column; }
+  header { padding:10px 20px; background:var(--ac); color:#fff; display:flex; align-items:center; gap:14px; }
+  header b { font-size:16px; }
+  header .hint { font-size:12px; opacity:.75; }
+  header .spacer { flex:1; }
+  button { font:inherit; cursor:pointer; border:1px solid var(--bd); background:#fff; border-radius:6px; padding:6px 14px; }
+  button.primary { background:var(--ac); color:#fff; border-color:var(--ac); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  #drop { margin:12px auto; padding:38px 60px; border:2px dashed var(--bd); border-radius:12px; text-align:center; color:var(--sub); background:#fff; }
+  #drop.over { border-color:var(--ac); color:var(--ac); }
+  #main { flex:1; display:none; min-height:0; }
+  #main.show { display:flex; }
+  aside { width:250px; overflow:auto; background:#fff; border-right:1px solid var(--bd); padding:10px; }
+  aside .item { padding:7px 10px; border-radius:6px; cursor:pointer; font-size:13px; display:flex; gap:6px; align-items:center; }
+  aside .item:hover { background:#eef1f8; }
+  aside .item.cur { background:var(--ac); color:#fff; }
+  aside .ok { color:#1a7f37; } aside .item.cur .ok { color:#9fe0b6; }
+  #editor { flex:1; display:flex; flex-direction:column; min-width:0; }
+  #docHead { padding:14px 24px 6px; }
+  #docHead h2 { font-size:19px; }
+  #docHead .meta { color:var(--sub); font-size:12px; margin-top:2px; }
+  #paras { flex:1; overflow:auto; padding:10px 24px 24px; }
+  .para { position:relative; background:#fff; border:1px solid var(--bd); border-radius:8px; padding:12px 16px; margin-bottom:10px; }
+  .para .no { position:absolute; top:-9px; left:12px; background:var(--ac); color:#fff; font-size:11px; border-radius:9px; padding:1px 8px; }
+  mark { background:var(--mark); padding:0 1px; border-radius:2px; }
+  #pop { position:fixed; display:none; z-index:50; }
+  #pop button { background:var(--ac); color:#fff; border-color:var(--ac); box-shadow:0 3px 10px rgba(0,0,0,.25); }
+  #panel { position:fixed; inset:0; background:rgba(10,16,34,.45); display:none; z-index:100; }
+  #panel.show { display:flex; align-items:center; justify-content:center; }
+  #panel .card { background:#fff; border-radius:12px; padding:22px 26px; width:460px; }
+  #panel h3 { font-size:16px; margin-bottom:4px; }
+  #panel .sel { color:var(--ac); background:#eef1f8; border-radius:6px; padding:6px 10px; font-size:14px; margin-bottom:14px; word-break:break-all; }
+  #panel .grp { margin-bottom:12px; }
+  #panel .grp label { display:block; font-size:12px; color:var(--sub); margin-bottom:5px; }
+  #panel .opts { display:flex; flex-wrap:wrap; gap:6px; }
+  #panel .opts button { padding:4px 11px; font-size:13px; }
+  #panel .opts button.on { background:var(--ac); color:#fff; border-color:var(--ac); }
+  #panel .row { display:flex; gap:10px; justify-content:flex-end; margin-top:16px; }
+  #err { color:#b42318; font-size:12px; min-height:16px; margin-top:8px; }
+  #labSide { width:270px; background:#fff; border-left:1px solid var(--bd); overflow:auto; padding:10px; font-size:13px; }
+  #labSide h4 { font-size:13px; color:var(--sub); margin:4px 0 8px; }
+  .lab { display:flex; align-items:center; gap:6px; padding:5px 8px; border:1px solid var(--bd); border-radius:6px; margin-bottom:6px; }
+  .lab .sev { font-weight:bold; border-radius:4px; padding:0 5px; color:#fff; font-size:12px; }
+  .sev.A { background:#b42318; } .sev.B { background:#c46a00; } .sev.C { background:#2760a8; }
+  .lab .x { margin-left:auto; cursor:pointer; color:var(--sub); }
+  .lab .x:hover { color:#b42318; }
+  #stats { font-size:12px; color:var(--sub); padding:6px 10px; border-top:1px solid var(--bd); }
+</style>
+</head>
+<body>
+<header>
+  <b>第二标注者标注工具</b>
+  <span class="hint">拖入模板 → 选中差错文字 → 标记 → 导出。规范见《标注规范_第二标注者.md》</span>
+  <span class="spacer"></span>
+  <button id="exportBtn" class="primary" disabled>导出 JSONL</button>
+</header>
+
+<div id="drop">把 <b>second_annotations_template.jsonl</b> 拖到这里，或
+  <input type="file" id="file" accept=".jsonl,.json" style="display:none">
+  <button onclick="file.click()">选择文件</button>
+</div>
+
+<div id="main">
+  <aside id="list"></aside>
+  <div id="editor">
+    <div id="docHead"><h2 id="dTitle"></h2><div class="meta" id="dMeta"></div></div>
+    <div id="paras"></div>
+    <div id="stats"></div>
+  </div>
+  <div id="labSide"><h4>当前稿件标注（<span id="labCount">0</span>）</h4><div id="labList"></div></div>
+</div>
+
+<div id="pop"><button id="popBtn">标记差错</button></div>
+
+<div id="panel">
+  <div class="card">
+    <h3>标记差错</h3>
+    <div class="sel" id="selText"></div>
+    <div class="grp"><label>类别（七选一）</label><div class="opts" id="catOpts"></div></div>
+    <div class="grp"><label>严重度</label><div class="opts" id="sevOpts"></div></div>
+    <div id="err"></div>
+    <div class="row"><button id="cancelBtn">取消</button><button id="okBtn" class="primary">确认标注</button></div>
+  </div>
+</div>
+
+<script>
+"use strict";
+const CATS = ["禁用词与规范用语","称谓与专名","易错词","语法搭配","标点与格式","数字与计量","一致性问题"];
+const SEVS = ["A","B","C"];
+const KIND = { "一致性问题":"consistency", "语法搭配":"semantic" };
+let docs = [], cur = -1;
+let pending = null; // {paraIdx, span}
+let selCat = "", selSev = "";
+
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ---------- 载入 ---------- */
+function parse(text) {
+  const t = text.trim();
+  let rows;
+  if (t[0] === "[") { const j = JSON.parse(t); rows = Array.isArray(j) ? j : (j.manuscripts || []); }
+  else rows = t.split(/\n+/).filter(Boolean).map(JSON.parse);
+  for (const r of rows) {
+    if (!r.id || !Array.isArray(r.paragraphs)) throw new Error("缺少 id 或 paragraphs 字段");
+    if (!Array.isArray(r.labels)) r.labels = [];
+  }
+  return rows;
+}
+function load(text, name) {
+  try {
+    docs = parse(text); cur = -1;
+    $("drop").style.display = "none"; $("main").classList.add("show");
+    $("exportBtn").disabled = false;
+    renderList();
+    show(0);
+  } catch (e) { alert("文件解析失败：" + e.message + "\n请确认拖入的是模板 JSONL。"); }
+}
+$("file").onchange = e => { const f = e.target.files[0]; if (f) f.text().then(load); };
+const dz = $("drop");
+["dragover","dragenter"].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.add("over"); }));
+["dragleave","drop"].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.remove("over"); }));
+dz.addEventListener("drop", e => { const f = e.dataTransfer.files[0]; if (f) f.text().then(load); });
+document.body.addEventListener("dragover", e => e.preventDefault());
+document.body.addEventListener("drop", e => { e.preventDefault(); const f = e.dataTransfer.files[0]; if (f) f.text().then(load); });
+
+/* ---------- 渲染 ---------- */
+function renderList() {
+  $("list").innerHTML = docs.map((d,i) =>
+    `<div class="item ${i===cur?"cur":""}" onclick="show(${i})">
+       <span class="ok">${d.labels.length ? "✓" : "○"}</span>${esc(String(d.id))} ${esc(d.title||"")}</div>`).join("");
+  $("stats").textContent = `已完成 ${docs.filter(d=>d.labels.length).length} / ${docs.length} 篇`;
+}
+function show(i) { cur = i; renderList(); renderDoc(); }
+function renderDoc() {
+  const d = docs[cur];
+  $("dTitle").textContent = d.title || d.id;
+  $("dMeta").textContent = `稿件 ${d.id} · ${d.paragraphs.length} 段 · 已标 ${d.labels.length} 条`;
+  $("paras").innerHTML = d.paragraphs.map((t,idx) => {
+    let html = esc(t);
+    const labs = d.labels.filter(l => l.para_idx === idx+1)
+      .sort((a,b) => b.span.length - a.span.length);
+    for (const l of labs) {
+      if (t.includes(l.span)) html = html.replace(esc(l.span), `<mark title="${l.category}·${l.severity}">${esc(l.span)}</mark>`);
+    }
+    return `<div class="para" data-p="${idx+1}"><span class="no">段 ${idx+1}</span>${html}</div>`;
+  }).join("");
+  $("labCount").textContent = d.labels.length;
+  $("labList").innerHTML = d.labels.map((l,i) =>
+    `<div class="lab"><span class="sev ${l.severity}">${l.severity}</span>
+       <span>段${l.para_idx} ${esc(l.span)}<br><small>${l.category}</small></span>
+       <span class="x" onclick="delLab(${i})">✕</span></div>`).join("") || `<div style="color:var(--sub)">尚未标注</div>`;
+}
+function delLab(i) { docs[cur].labels.splice(i,1); renderDoc(); renderList(); }
+
+/* ---------- 选中 → 标记 ---------- */
+document.addEventListener("mouseup", () => {
+  setTimeout(() => {
+    const sel = getSelection();
+    const text = sel ? sel.toString().trim() : "";
+    if (!text || text.length > 60 || !sel.anchorNode) { $("pop").style.display = "none"; return; }
+    let node = sel.anchorNode, para = null;
+    while (node && !(node.classList && node.classList.contains("para"))) node = node.parentNode;
+    if (!node) { $("pop").style.display = "none"; return; }
+    const r = sel.getRangeAt(0).getBoundingClientRect();
+    $("pop").style.display = "block";
+    $("pop").style.left = Math.min(r.left, innerWidth-140) + "px";
+    $("pop").style.top = (r.bottom + 6) + "px";
+    pending = { paraIdx: +node.dataset.p, span: text };
+  }, 10);
+});
+$("popBtn").onclick = () => {
+  if (!pending) return;
+  const d = docs[cur];
+  if (!d.paragraphs[pending.paraIdx-1].includes(pending.span)) {
+    alert("选区未通过校验：该文字未出现在对应段落中（可能多段连选）。请只选中同一段内的文字。");
+    $("pop").style.display = "none"; return;
+  }
+  $("selText").textContent = `段 ${pending.paraIdx}：「${pending.span}」`;
+  selCat = ""; selSev = "";
+  $("catOpts").innerHTML = CATS.map(c => `<button data-c="${c}" onclick="pick('cat','${c}',this)">${c}</button>`).join("");
+  $("sevOpts").innerHTML = SEVS.map(s => `<button data-s="${s}" onclick="pick('sev','${s}',this)">${s} 级</button>`).join("");
+  $("err").textContent = "";
+  $("pop").style.display = "none";
+  $("panel").classList.add("show");
+};
+window.pick = (g, v, btn) => {
+  if (g === "cat") selCat = v; else selSev = v;
+  [...btn.parentNode.children].forEach(b => b.classList.remove("on"));
+  btn.classList.add("on");
+};
+$("cancelBtn").onclick = () => { $("panel").classList.remove("show"); getSelection().removeAllRanges(); };
+$("okBtn").onclick = () => {
+  if (!selCat || !selSev) { $("err").textContent = "请选择类别和严重度"; return; }
+  docs[cur].labels.push({
+    para_idx: pending.paraIdx, span: pending.span,
+    category: selCat, severity: selSev, kind: KIND[selCat] || "error"
+  });
+  $("panel").classList.remove("show");
+  getSelection().removeAllRanges();
+  renderDoc(); renderList();
+};
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("panel").classList.remove("show"); });
+
+/* ---------- 导出 ---------- */
+$("exportBtn").onclick = () => {
+  const empty = docs.filter(d => !d.labels.length).map(d => d.id);
+  if (empty.length && !confirm(`还有 ${empty.length} 篇未标注：\n${empty.join("、")}\n\n确认导出（未标注篇目的 labels 为空）？`)) return;
+  const text = docs.map(d => JSON.stringify(d)).join("\n") + "\n";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type:"application/jsonl"}));
+  a.download = "second_annotations.jsonl";
+  a.click();
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+{
+ "summary": {
+  "labels": 17,
+  "tp": 11,
+  "preds": 12,
+  "precision": 0.9167,
+  "recall": 0.6471,
+  "f1": 0.7586,
+  "severity_accuracy": 1.0,
+  "false_pos_total": 1,
+  "c_metrics": {
+   "labels": 0,
+   "tp": 0,
+   "preds": 13,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "noise_total": 13
+  },
+  "llm_calls_total": 101,
+  "elapsed_ms_total": 210671,
+  "wall_ms": 212280
+ },
+ "results": [
+  {
+   "id": "EX01",
+   "n_labels": 3,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    2
+   ],
+   "missed": [
+    "预计签约项目将有望超过30个"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 9,
+   "elapsed_ms": 20318
+  },
+  {
+   "id": "EX02",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 11,
+   "elapsed_ms": 35129
+  },
+  {
+   "id": "EX03",
+   "n_labels": 1,
+   "n_preds": 1,
+   "n_tp": 1,
+   "tp_pred_idx": [
+    0
+   ],
+   "tp_label_idx": [
+    0
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 10,
+   "elapsed_ms": 19886
+  },
+  {
+   "id": "EX04",
+   "n_labels": 2,
+   "n_preds": 3,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    1,
+    2
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [
+    {
+     "text": "业务用房面积平均增加四成",
+     "cat": "语法搭配",
+     "sev": "B",
+     "rule": null,
+     "para": 1
+    }
+   ],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 11,
+   "elapsed_ms": 23529
+  },
+  {
+   "id": "EX05",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "能否实现\"全年常绿、四季有花\"的景观目标，取决于后续养护资金的持续投入",
+    "项目累计总投资2.3亿元"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 3,
+   "c_noise": 3,
+   "guard_suppressed": 0,
+   "llm_calls": 11,
+   "elapsed_ms": 23567
+  },
+  {
+   "id": "EX06",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 3,
+   "c_noise": 3,
+   "guard_suppressed": 0,
+   "llm_calls": 11,
+   "elapsed_ms": 21237
+  },
+  {
+   "id": "EX07",
+   "n_labels": 0,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 2,
+   "llm_calls": 9,
+   "elapsed_ms": 18889
+  },
+  {
+   "id": "EX08",
+   "n_labels": 3,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    1,
+    2
+   ],
+   "missed": [
+    "香港政府"
+   ],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "B",
+     "pred": "B"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 8,
+   "elapsed_ms": 8966
+  },
+  {
+   "id": "EX09",
+   "n_labels": 2,
+   "n_preds": 0,
+   "n_tp": 0,
+   "tp_pred_idx": [],
+   "tp_label_idx": [],
+   "missed": [
+    "苗族人似乎天生就有一双巧手",
+    "围绕苗绣技艺传承为主题"
+   ],
+   "false_pos": [],
+   "sev_agree": [],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 0,
+   "c_noise": 0,
+   "guard_suppressed": 0,
+   "llm_calls": 9,
+   "elapsed_ms": 15971
+  },
+  {
+   "id": "EX10",
+   "n_labels": 2,
+   "n_preds": 2,
+   "n_tp": 2,
+   "tp_pred_idx": [
+    0,
+    1
+   ],
+   "tp_label_idx": [
+    0,
+    1
+   ],
+   "missed": [],
+   "false_pos": [],
+   "sev_agree": [
+    {
+     "label": "A",
+     "pred": "A"
+    },
+    {
+     "label": "B",
+     "pred": "B"
+    }
+   ],
+   "c_labels": 0,
+   "c_tp": 0,
+   "c_preds": 1,
+   "c_noise": 1,
+   "guard_suppressed": 0,
+   "llm_calls": 12,
+   "elapsed_ms": 23179
+  }
+ ]
+}
